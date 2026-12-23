@@ -1,6 +1,0 @@
-Options -Indexes
-<IfModule mod_headers.c>
-  <FilesMatch "site\.js$">
-    Header set Cache-Control "no-cache, must-revalidate"
-  </FilesMatch>
-</IfModule>
