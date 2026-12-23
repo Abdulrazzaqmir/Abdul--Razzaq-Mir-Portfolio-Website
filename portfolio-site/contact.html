@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Abdul-Razzaq Mir</title>
+<meta name="description" content="Contact Abdul-Razzaq Mir for video editing and YouTube channel management projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/data.js"></script>
+<script src="data/site.js"></script>
+<script src="js/apply.js"></script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i class="b b1"></i><i class="b b2"></i><i class="b b3"></i><i class="b b4"></i></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="index.html">Abdul-Razzaq <span>Mir</span></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  <nav id="menu">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="btn sm on" aria-current="page">Contact</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="phead">
+    <h1 data-t="ct_title">Contact</h1>
+    <p data-t="ct_intro">Tell me what you're making and I'll get back to you.</p>
+  </section>
+
+  <section class="cgrid">
+    <aside class="cinfo rv">
+      <div class="ci"><span class="cl">Email</span><a id="cMail" href="#"></a></div>
+      <div class="ci"><span class="cl">WhatsApp</span><b id="cWa"></b></div>
+      <div class="ci"><span class="cl">CV</span><a href="#" data-cv data-t="ct_cvBtn">Download my CV (PDF)</a></div>
+      <div class="ci"><span class="cl">Follow my work</span><div class="csoc" id="cSoc"></div></div>
+    </aside>
+
+    <div class="cform rv">
+      <p class="cinv" data-t="ct_invite">Got an editing or channel management project? Send me the details below.</p>
+      <form id="cf" novalidate>
+        <div class="fld"><label for="fn">Name</label><input id="fn" name="name" type="text" autocomplete="name" required></div>
+        <div class="fld"><label for="fe">Email</label><input id="fe" name="email" type="email" autocomplete="email" required></div>
+        <div class="two">
+          <div class="fld"><label for="fp">Project type</label>
+            <select id="fp" name="project" required><option value="">Select one</option><option>YouTube Video Editing</option><option>Short Form Reels Editing</option><option>Color Grading &amp; Sound Design</option><option>Full Channel Management</option><option>Something else</option></select></div>
+          <div class="fld"><label for="fb">Budget</label>
+            <select id="fb" name="budget" required><option value="">Select one</option><option>Under $100</option><option>$100 to $300</option><option>$300 to $600</option><option>$600 or more</option><option>Not sure yet</option></select></div>
+        </div>
+        <div class="fld"><label for="fm">Message</label><textarea id="fm" name="message" rows="5" required></textarea></div>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn sub" type="submit">Send message</button>
+        <p class="fstat" id="fs" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap fgrid">
+    <div><a class="logo" href="index.html">Abdul-Razzaq <span>Mir</span></a><p data-t="ft_tagline">Turning raw footage into stories that hook.</p></div>
+    <div class="fl"><a href="index.html">Home</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+    <div class="soc" id="soc"></div>
+  </div>
+  <p class="copy">&copy; <span id="yr"></span> Abdul-Razzaq Mir. All rights reserved.</p>
+</footer>
+
+<script src="js/common.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

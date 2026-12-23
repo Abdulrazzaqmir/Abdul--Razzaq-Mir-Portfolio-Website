@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio | Abdul-Razzaq Mir</title>
+<meta name="description" content="Selected video editing, reels, color grading and sound design projects by Abdul-Razzaq Mir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/data.js"></script>
+<script src="data/site.js"></script>
+<script src="js/apply.js"></script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i class="b b1"></i><i class="b b2"></i><i class="b b3"></i><i class="b b4"></i></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="index.html">Abdul-Razzaq <span>Mir</span></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  <nav id="menu">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="portfolio.html" class="on" aria-current="page">Portfolio</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="btn sm">Contact</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="phead">
+    <h1 data-t="pf_title">My work</h1>
+    <p data-t="pf_intro">Pick a category to browse projects. Select any card to see more.</p>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Project categories"><i class="pill" id="pill"></i></div>
+  </section>
+  <section class="pgrid" id="pgrid" aria-live="polite"></section>
+  <div class="center"><button type="button" class="btn ghost" id="more" hidden>Show more projects</button></div>
+  <section class="sec">
+    <div class="cta">
+      <h3 data-t="pf_ctaTitle">Like what you see?</h3>
+      <p data-t="pf_ctaText">Let's make your next video the one people share.</p>
+      <a class="btn" href="contact.html" data-t="pf_ctaBtn">Contact Me</a>
+    </div>
+  </section>
+</main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbT" aria-hidden="true">
+  <div class="lbp">
+    <button class="lbx" id="lbX" aria-label="Close">&times;</button>
+    <div class="lbi" id="lbI"></div>
+    <div class="lbt">
+      <small id="lbC"></small>
+      <h3 id="lbT"></h3>
+      <p id="lbD"></p>
+      <div class="lbtl" id="lbTl"></div>
+      <div class="lbn"><a id="lbL" class="btn sm" target="_blank" rel="noopener" hidden>Visit project</a><button id="lbPrev" class="btn ghost sm" type="button">Previous</button><button id="lbNext" class="btn ghost sm" type="button">Next</button></div>
+    </div>
+  </div>
+</div>
+
+<footer class="foot">
+  <div class="wrap fgrid">
+    <div><a class="logo" href="index.html">Abdul-Razzaq <span>Mir</span></a><p data-t="ft_tagline">Turning raw footage into stories that hook.</p></div>
+    <div class="fl"><a href="index.html">Home</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+    <div class="soc" id="soc"></div>
+  </div>
+  <p class="copy">&copy; <span id="yr"></span> Abdul-Razzaq Mir. All rights reserved.</p>
+</footer>
+
+<script src="js/common.js"></script>
+<script src="js/portfolio.js"></script>
+</body>
+</html>

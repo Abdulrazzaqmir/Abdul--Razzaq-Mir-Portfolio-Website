@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdul-Razzaq Mir | Video Editor &amp; Content Creator</title>
+<meta name="description" content="Turning raw footage into stories that hook. Portfolio of Abdul-Razzaq Mir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/data.js"></script>
+<script src="data/site.js"></script>
+<script src="js/apply.js"></script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i class="b b1"></i><i class="b b2"></i><i class="b b3"></i><i class="b b4"></i></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="index.html">Abdul-Razzaq <span>Mir</span></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  <nav id="menu">
+    <a href="index.html" class="on">Home</a>
+    <a href="services.html">Services</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="btn sm">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero wrap">
+  <div class="hero-text">
+    <p class="hi" data-t="home_hi">Hi, I'm</p>
+    <h1 data-t="home_name">Abdul-Razzaq Mir</h1>
+    <h2 data-t="home_title">Video Editor &amp; Digital Marketing Specialist</h2>
+    <p class="tag" data-t="home_tagline">Turning raw footage into stories that hook.</p>
+    <ul class="chips" id="chips"></ul>
+    <div class="hbtns"><a class="btn" href="portfolio.html" data-t="home_cta">View My Work</a><a class="btn ghost" href="#" data-cv data-t="home_cvBtn">Download CV</a></div>
+  </div>
+  <div class="photo"><div class="frame"><img data-profile id="profileImg" src="assets/profile-placeholder.svg" alt="Portrait of Abdul-Razzaq Mir" width="400" height="480"></div></div>
+</section>
+
+<section class="wrap sec rv">
+  <h3 class="st" data-t="home_servicesTitle">What I do</h3>
+  <div class="services" id="services"></div>
+</section>
+
+<section class="wrap sec rv">
+  <h3 class="st" data-t="home_workTitle">Featured work</h3>
+  <div class="grid" id="work"></div>
+  <div class="center"><a class="btn ghost" href="portfolio.html" data-t="home_workBtn">View Full Portfolio</a></div>
+</section>
+
+<section class="wrap sec rv">
+  <h3 class="st" data-t="home_quotesTitle">Kind words</h3>
+  <div class="slider" id="slider"><div class="track" id="track"></div><div class="dots" id="dots"></div></div>
+</section>
+
+<section class="sec rv">
+  <h3 class="st wrap" data-t="home_brandsTitle">Brands I've worked with</h3>
+  <div class="marquee" aria-label="Brands"><div class="mtrack" id="brands"></div></div>
+</section>
+
+<section class="wrap sec rv">
+  <div class="cta">
+    <h3 data-t="home_ctaTitle">Have a project in mind?</h3>
+    <p data-t="home_ctaText">Tell me what you're making. I'll reply within a day.</p>
+    <a class="btn" href="contact.html" data-t="home_ctaBtn">Contact Me</a>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap fgrid">
+    <div><a class="logo" href="index.html">Abdul-Razzaq <span>Mir</span></a><p data-t="ft_tagline">Turning raw footage into stories that hook.</p></div>
+    <div class="fl"><a href="index.html">Home</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+    <div class="soc" id="soc"></div>
+  </div>
+  <p class="copy">&copy; <span id="yr"></span> Abdul-Razzaq Mir. All rights reserved.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
